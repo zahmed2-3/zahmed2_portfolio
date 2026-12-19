@@ -80,27 +80,37 @@
 <article class="card">
   <div class="card-top">
     <span>ARTIFACT 04</span>
-    <span class="status">In Progress</span>
+    <span class="status complete">Completed</span>
   </div>
 
   <h3>Grade Calculator</h3>
 
   <p>
-    My teammate Waleid Sami and I built a grade calculator for a college student using Claude Code, HTML, CSS, and JavaScript. It calculates current grades and shows the score needed on the next exam to reach a desired GPA.
+    A group project with my teammate Waleid Sami. We built a one-page grade calculator for a South Seattle College student using Claude Code, HTML, CSS, and JavaScript. The user enters their homework, quiz, midterm, and participation scores and picks a goal GPA. The page shows their current grade and the score they need on their next exam to reach that goal. It follows the class's rules: five weighted categories, the lowest quiz dropped, a 10% late homework penalty, and missing work counted as 0.
   </p>
 
   <div class="reflection">
-    <strong>Progress So Far</strong>
-  
-<h4>Reflection</h4>
-<p><strong>Week 1:</strong> My teammate Waleid Sami and I planned our grade calculator and split up the work. We set up our shared GitHub repository and organized the project files. I learned how important planning and teamwork are before starting a project.</p>
+    <strong>My Contributions</strong>
+    <p>
+      Waleid and I split the project into two halves in our plan. He owned the input side (<code>index.html</code>, <code>script.js</code>, <code>style.css</code>). I owned the math and results side (<code>math.js</code>, <code>results.js</code>): converting the goal GPA to a percentage, dropping the lowest quiz, applying the late penalty, counting blanks as zero, the weighted average, and the score needed on the next exam.
+    </p>
+    <p>
+      Waleid drafted a first version of the math and results files so we could test the calculator end to end. I reviewed that code and agreed on the data passed from the input side to the math side, which is documented at the top of <code>math.js</code>. I also updated the project log (<code>LOG.md</code>) to record who built what, my review, and the open questions we still needed to confirm with our user.
+    </p>
 
-<p><strong>Week 2:</strong> We finished building the calculator. Waleid worked on the inputs while I worked on the calculations and results. We used Claude Code, created 19 tests and combined our work through GitHub. I learned more about JavaScript, testing and communicating with a teammate to make sure everything works together.</p>
-
+    <strong>What I Learned</strong>
+    <p>
+      Working with Waleid taught me how to split a project so two people can work at the same time without getting in each other's way. Agreeing on the data passed between our halves early meant the input and math sides fit together. I also learned to work through branches and pull requests instead of pushing to main. Reviewing a teammate's code and keeping a shared log up to date turned out to be as important as writing the code.
+    </p>
   </div>
 
-  
-<a href="https://waleid23.github.io/grade-calculator/" target="_blank" rel="noopener noreferrer">View Project →</a>
+  <div style="margin-top: auto; display: flex; flex-wrap: wrap; gap: 0 24px;">
+    <a href="https://github.com/Waleid23/grade-calculator"
+       target="_blank"
+       rel="noopener noreferrer">
+      Group Repository →
+    </a>
+  </div>
 
 </article>
 
